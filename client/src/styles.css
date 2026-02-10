@@ -1,0 +1,56 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: #101727;
+  background: #f5f8ff;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.site-shell {
+  width: min(900px, 92vw);
+  margin: 2rem auto 4rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+input, textarea, button {
+  padding: 0.65rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font: inherit;
+}
+
+button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled { opacity: 0.6; cursor: default; }
+.error { color: #c1121f; margin: 0; }
+.post { border-top: 1px solid #e2e8f0; padding-top: 0.8rem; margin-top: 0.8rem; }
+.post:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
+.meta { color: #475569; font-size: 0.9rem; }
+.downloads { display: grid; gap: 0.25rem; }
+a { color: #1d4ed8; }
